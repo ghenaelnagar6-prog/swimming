@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghena Elnagar | Swimming Coach</title>
+<meta name="description" content="Portfolio of Ghena Elnagar: swimming coach, physical education specialist, and builder of Hayah, an AI system that detects child drowning in real time.">
+<style>
+  :root {
+    --ink: #0b4a5c;
+    --water: #3bb8d8;
+    --sky: #e4f6fc;
+    --sky2: #c4ebf7;
+    --foam: #f2fbfe;
+    --lane-red: #e8656b;
+    --lane-blue: #4a86e8;
+    --text: #1f3f4a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; color: var(--text); line-height: 1.7; background: #fff; }
+  a { color: #0f6f8a; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--lane-blue); outline-offset: 3px; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.2; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 6%; }
+  section { padding: 72px 0; }
+  h2 { font-size: 2rem; margin-bottom: 28px; }
+
+  .rope { height: 10px; background: repeating-linear-gradient(90deg, var(--lane-red) 0 28px, #fff 28px 44px, var(--lane-blue) 44px 72px, #fff 72px 88px); }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); border-bottom: 1px solid var(--sky2); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; gap: 8px; }
+  nav strong { color: var(--ink); font-family: Georgia, serif; font-size: 1.1rem; }
+  nav ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+  nav a { color: #2a6c80; text-decoration: none; font-size: .95rem; }
+  nav a:hover { color: var(--ink); text-decoration: underline; }
+
+  .hero { background: linear-gradient(180deg, var(--sky) 0%, var(--sky2) 100%); padding: 56px 0 64px; }
+  .hero .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); margin-bottom: 10px; }
+  .hero .role { color: #1b7f9a; font-size: 1.5rem; font-family: Georgia, serif; margin-bottom: 20px; }
+  .hero p { max-width: 52ch; margin-bottom: 28px; }
+  .hero img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 55% 45%; border-radius: 8px; border: 6px solid #fff; box-shadow: 0 8px 24px rgba(11,74,92,.18); }
+  .btn { display: inline-block; padding: 12px 26px; border-radius: 4px; text-decoration: none; font-weight: 600; margin: 0 10px 10px 0; }
+  .btn.primary { background: var(--water); color: #05323f; }
+  .btn.primary:hover { background: #5cc8e3; }
+  .btn.ghost { border: 2px solid var(--water); color: var(--ink); background: rgba(255,255,255,.5); }
+  .btn.ghost:hover { background: #fff; }
+
+  .about p { max-width: 70ch; font-size: 1.08rem; margin-bottom: 16px; }
+
+  .facts { background: var(--foam); }
+  .facts .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 28px; }
+  .fact { border-left: 5px solid var(--water); padding-left: 18px; }
+  .fact b { display: block; font-family: Georgia, serif; font-size: 2.1rem; color: var(--ink); }
+
+  .timeline { border-left: 4px solid var(--sky2); margin-left: 8px; }
+  .job { position: relative; padding: 0 0 36px 30px; }
+  .job::before { content: ""; position: absolute; left: -12px; top: 6px; width: 20px; height: 20px; background: #fff; border: 4px solid var(--water); border-radius: 50%; }
+  .job h3 { font-size: 1.3rem; }
+  .job .meta { color: #1b7f9a; font-size: .95rem; margin-bottom: 8px; }
+  .job li { margin-left: 18px; margin-bottom: 4px; }
+
+  .project { background: var(--sky); }
+  .project h3 { font-size: 1.5rem; margin-bottom: 12px; }
+  .project .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .project .score { font-family: Georgia, serif; font-size: 4.2rem; color: #1b7f9a; line-height: 1; }
+  .project .score small { display: block; font-family: "Segoe UI", Arial, sans-serif; font-size: 1rem; color: var(--text); margin-top: 8px; }
+  .tags { margin: 18px 0 24px; }
+  .tags span { display: inline-block; background: #fff; border: 1px solid var(--water); border-radius: 4px; padding: 3px 12px; margin: 0 8px 8px 0; font-size: .9rem; color: var(--ink); }
+
+  .edu-item { margin-bottom: 26px; }
+  .edu-item h3 { font-size: 1.25rem; }
+  .edu-item p { color: #3d6573; }
+
+  .skills { background: var(--foam); }
+  .skills .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+  .skills h3 { margin-bottom: 12px; font-size: 1.2rem; }
+  .skills .chips span { display: inline-block; background: #fff; border: 1px solid var(--sky2); border-radius: 4px; padding: 4px 12px; margin: 0 8px 8px 0; font-size: .95rem; }
+
+  .contact p { margin-bottom: 18px; max-width: 60ch; }
+  .contact ul { list-style: none; }
+  .contact li { margin-bottom: 8px; }
+
+  footer { background: var(--sky2); color: var(--ink); text-align: center; padding: 22px 0; font-size: .9rem; }
+
+  @media (max-width: 760px) {
+    .hero .wrap, .project .cols, .skills .cols { grid-template-columns: 1fr; }
+    .hero img { max-height: 440px; }
+    section { padding: 52px 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Ghena Elnagar</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#hayah">Hayah</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img src="ghena.jpg" alt="Ghena Elnagar in the pool, giving a thumbs up">
+    <div>
+      <h1>Ghena Elnagar</h1>
+      <p class="role">Swimming Coach</p>
+      <p>I coach swimmers at Ittihad Basyoun Sports Club in Egypt, and I build AI tools that help lifeguards and coaches spot a drowning child in time.</p>
+      <a class="btn primary" href="Ghena_Elnagar_Swimming_CV_EN.pdf" target="_blank" rel="noopener">View my CV</a>
+      <a class="btn ghost" href="#hayah">See the Hayah project</a>
+    </div>
+  </div>
+</header>
+<div class="rope" aria-hidden="true"></div>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I graduated from the Faculty of Physical Education at Tanta University in 2023 with an Excellent with Honors grade (85.00%). Since then I have worked as a coach and sports teams supervisor at Ittihad Basyoun Sports Club, where I taught swimming for two seasons.</p>
+    <p>I am now doing a Master's degree in Physical Education at Benha University. My thesis is about helping people overcome fear of water.</p>
+    <p>Alongside coaching, I completed a 9-month Applied AI Diploma and used it to build Hayah, a computer vision system for drowning detection.</p>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap grid">
+    <div class="fact"><b>3 years</b>Coaching and supervising club teams</div>
+    <div class="fact"><b>97.34%</b>Test accuracy of the Hayah model</div>
+    <div class="fact"><b>40,000+</b>Pool images used to train Hayah</div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="job">
+        <h3>Swimming Coach</h3>
+        <div class="meta">Ittihad Basyoun Sports Club, Egypt | 2024 – 2025</div>
+        <ul>
+          <li>Coached swimming for two years, confirmed by an official club experience certificate.</li>
+          <li>Received a written recommendation for outstanding performance, experience and good conduct.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Sports Teams Supervisor and Coach</h3>
+        <div class="meta">Ittihad Basyoun Sports Club, Egypt | Jul 2022 – Jun 2025</div>
+        <ul>
+          <li>Supervised and trained the club's sports teams for three years, confirmed by an official club experience certificate.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rope" aria-hidden="true"></div>
+
+<section id="hayah" class="project">
+  <div class="wrap">
+    <h2>Selected project</h2>
+    <div class="cols">
+      <div>
+        <h3>Hayah (حياة): AI drowning detection</h3>
+        <p>Hayah watches pool video and flags a child who may be drowning, in real time. It combines a YOLOv8n person detector with a Light CNN classifier and runs through an end-to-end video inference pipeline.</p>
+        <div class="tags">
+          <span>Python</span><span>Light CNN</span><span>YOLOv8n</span><span>Anomaly detection</span><span>Computer vision</span>
+        </div>
+        <a class="btn primary" href="https://web-production-34327.up.railway.app" target="_blank" rel="noopener">Open the live demo</a>
+        <a class="btn ghost" href="https://github.com/ghenaelnagar6-prog" target="_blank" rel="noopener">Source code on GitHub</a>
+      </div>
+      <div>
+        <div class="score">97.34%<small>test accuracy on unseen pool images</small></div>
+        <p style="margin-top:22px">Built during the Applied AI Diploma at Digital Pioneers Initiative (Digilians).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu-item">
+      <h3>Master's Degree in Physical Education (in progress)</h3>
+      <p>Benha University, Egypt | Sep 2025 – present<br>Thesis: Overcoming Fear of Water</p>
+    </div>
+    <div class="edu-item">
+      <h3>Bachelor's Degree in Physical Education</h3>
+      <p>Faculty of Physical Education, Tanta University, Egypt | May 2023<br>Excellent with Honors (85.00%)</p>
+    </div>
+    <div class="edu-item">
+      <h3>Applied AI Diploma (9 months)</h3>
+      <p>Digital Pioneers Initiative (Digilians) | Mar 2026 – Nov 2026</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="cols">
+      <div class="chips">
+        <h3>Swimming and sports</h3>
+        <span>Swimming coaching</span><span>Swim instruction</span><span>Team supervision</span><span>Athletic training</span><span>Physical education</span><span>Aquatic safety</span><span>Drowning prevention</span>
+      </div>
+      <div class="chips">
+        <h3>Technical</h3>
+        <span>Python</span><span>Computer vision</span><span>Deep learning</span><span>CNN</span><span>Anomaly detection</span><span>Video inference</span><span>Streamlit</span><span>Git and GitHub</span>
+      </div>
+    </div>
+    <p style="margin-top:20px">Languages: Arabic (native), English (professional working proficiency).</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Want a swimming coach, or want to talk about aquatic safety and AI? Send me an email.</p>
+    <ul>
+      <li>Email: <a href="mailto:elnagarghena@gmail.com">elnagarghena@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://linkedin.com/in/ghena-elnagaranddata" target="_blank" rel="noopener">linkedin.com/in/ghena-elnagaranddata</a></li>
+      <li>GitHub: <a href="https://github.com/ghenaelnagar6-prog" target="_blank" rel="noopener">github.com/ghenaelnagar6-prog</a></li>
+    </ul>
+    <p style="margin-top:22px"><a class="btn primary" href="Ghena_Elnagar_Swimming_CV_EN.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a></p>
+  </div>
+</section>
+
+<div class="rope" aria-hidden="true"></div>
+<footer>© 2026 Ghena Elnagar</footer>
+
+</body>
+</html>
